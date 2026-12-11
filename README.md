@@ -5,7 +5,8 @@
 - **Name:** Paul James Cabrido
 - **Major:** BSIT (Bachelor of Science in Information Technology)
 - **Course & Section:** BSIT — IDA-3
-- **Project Title:** Stock Track
+- **Project Theme:** Trading App
+- **List of Pages:** 10 Pages
 
 ## 2. UX Project Proposal
 
