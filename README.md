@@ -6,9 +6,6 @@
 - **Major:** BSIT (Bachelor of Science in Information Technology)
 - **Course & Section:** BSIT — IDA-3
 - **Project Title:** Stock Track
-- **Root Folder Name:** HUMCOM1_IDA3_Cabrido_PaulJames_
-- **Date of Week 1 Check:** Not provided
-- **No-Switch Policy:** [ ] To be confirmed by the student.
 
 ## 2. UX Project Proposal
 
